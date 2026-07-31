@@ -17,7 +17,7 @@ Biblioteca Python com cifras classicas e ferramentas de criptoanalise.
 
 Clone o repositorio:
 
-    git clone https://github.com/SEU_USUARIO/cifrario.git
+    git clone https://github.com/fililpe/cifrario.git
 
 Entre na pasta do projeto:
 
