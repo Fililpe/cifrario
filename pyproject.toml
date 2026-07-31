@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cifrario"
+version = "1.0.0"
+description = "Cifras classicas (Cesar, Vigenere, Atbash) e criptoanalise em Python puro"
+authors = [
+    { name = "Filipe Sousa" }
+]
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["cifrario"]
